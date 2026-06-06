@@ -28,3 +28,11 @@ O arquivo principal tem a variável `DEBUG = True`.
 
 - `True` habilita logs detalhados no `py_log.txt`
 - `False` desliga os logs
+
+## Speed limiter
+
+Nesta branch existe um botão `Limiter: ON/OFF` na janela.
+
+- o estado do limitador é ligado e desligado pelo botão
+- a lógica avalia quando a velocidade passa de `150 km/h`
+- a API Python base do Assetto Corsa expõe telemetry e UI, mas não um método oficial de escrita direta no acelerador
